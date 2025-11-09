@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сведения об организации - Автошкола Мегаполис</title>
+    <link rel="icon" type="image/x-icon" href="img/icon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/org.css">
+</head>
+
+<body>
+    <!-- Модальное окно для записи -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <button class="modal-close" id="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2>Позвоните нам!</h2>
+            <p>Мы проконсультируем вас по всем вопросам и поможем выбрать подходящий график обучения.</p>
+
+            <div class="modal-contacts">
+                <div class="modal-contact-item">
+                    <div class="modal-contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="modal-contact-text">
+                        <h3>Телефон</h3>
+                        <p><a href="tel:+79230322200">+7 (923) 032-22-00</a></p>
+                    </div>
+                </div>
+                <div class="modal-contact-item">
+                    <div class="modal-contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="modal-contact-text">
+                        <h3>Email</h3>
+                        <p><a href="mailto:kem.megapolis@ya.ru">kem.megapolis@ya.ru</a></p>
+                    </div>
+                </div>
+                <div class="modal-contact-item">
+                    <div class="modal-contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="modal-contact-text">
+                        <h3>Адрес</h3>
+                        <p>г. Кемерово, ул. Примерная, д. 10</p>
+                    </div>
+                </div>
+            </div>
+
+            <p><strong>Режим работы:</strong> Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</p>
+        </div>
+    </div>
+    <!-- Шапка с блоками -->
+    <header>
+    <div class="container header-container">
+        <div class="logo">
+            <img src="img/logo.svg" alt="Мегаполис">
+        </div>
+
+        <nav>
+            <ul class="nav-blocks">
+                <li class="nav-block">
+                    <a href="index.html#about">
+                        <i class="fas fa-school"></i>
+                        <span>О нас</span>
+                    </a>
+                </li>
+                <li class="nav-block">
+                    <a href="index.html#advantages">
+                        <i class="fas fa-star"></i>
+                        <span>Преимущества</span>
+                    </a>
+                </li>
+                <li class="nav-block">
+                    <a href="index.html#prices">
+                        <i class="fas fa-tag"></i>
+                        <span>Цены</span>
+                    </a>
+                </li>
+                <li class="nav-block">
+                    <a href="index.html#fleet">
+                        <i class="fas fa-car"></i>
+                        <span>Автопарк</span>
+                    </a>
+                </li>
+                <li class="nav-block">
+                    <a href="index.html#instructors">
+                        <i class="fas fa-user-tie"></i>
+                        <span>Инструкторы</span>
+                    </a>
+                </li>
+                <li class="nav-block">
+                    <a href="index.html#contacts">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Контакты</span>
+                    </a>
+                </li>
+                <li class="nav-block">
+                    <a href="organization-info.html">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Сведения об организации</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="tel:+79230322200" class="phone">
+                <i class="fas fa-phone"></i> +7 (923) 032-22-00
+            </a>
+            <a href="#" class="btn btn-primary signup-btn">
+                <i class="fas fa-calendar-check"></i> Записаться
+            </a>
+        </div>
+
+        <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</header>
+
+    <!-- Основной контент страницы -->
+    <div class="content-wrapper">
+        <section class="info-page">
+            <div class="container">
+                <a href="index.html" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Назад на главную
+                </a>
+
+                <div class="info-content">
+                    <h1>Сведения об образовательной организации</h1>
+                    <p class="section-subtitle">Вся официальная информация о нашей автошколе в соответствии с приказом
+                        Рособрнадзора от 04.08.2023 N 1493</p>
+
+                    <div class="info-buttons-grid">
+                        <button class="info-btn" data-section="basic-info">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Основные сведения</span>
+                        </button>
+                        <button class="info-btn" data-section="structure">
+                            <i class="fas fa-sitemap"></i>
+                            <span>Структура и органы управления</span>
+                        </button>
+                        <button class="info-btn" data-section="documents">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Документы</span>
+                        </button>
+                        <button class="info-btn" data-section="education">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Образование</span>
+                        </button>
+                        <button class="info-btn" data-section="management">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Руководство</span>
+                        </button>
+                        <button class="info-btn" data-section="teachers">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <span>Педагогический состав</span>
+                        </button>
+                        <button class="info-btn" data-section="material-base">
+                            <i class="fas fa-building"></i>
+                            <span>Материально-техническое обеспечение</span>
+                        </button>
+                        <button class="info-btn" data-section="paid-services">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Платные образовательные услуги</span>
+                        </button>
+                        <button class="info-btn" data-section="financial">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Финансово-хозяйственная деятельность</span>
+                        </button>
+                        <button class="info-btn" data-section="vacancies">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Вакантные места для приема</span>
+                        </button>
+                        <button class="info-btn" data-section="scholarships">
+                            <i class="fas fa-hand-holding-usd"></i>
+                            <span>Стипендии и меры поддержки</span>
+                        </button>
+                        <button class="info-btn" data-section="international">
+                            <i class="fas fa-globe"></i>
+                            <span>Международное сотрудничество</span>
+                        </button>
+                        <button class="info-btn" data-section="nutrition">
+                            <i class="fas fa-utensils"></i>
+                            <span>Организация питания</span>
+                        </button>
+                        <button class="info-btn" data-section="standards">
+                            <i class="fas fa-book"></i>
+                            <span>Образовательные стандарты</span>
+                        </button>
+                    </div>
+
+                    <!-- Контейнер для отображения информации -->
+                    <div class="info-display">
+                        <div class="info-placeholder">
+                            <i class="fas fa-info-circle"></i>
+                            <h3>Выберите раздел</h3>
+                            <p>Нажмите на кнопку выше, чтобы просмотреть соответствующую информацию</p>
+                        </div>
+
+                        <!-- Основные сведения -->
+                        <div class="info-section-content" id="basic-info">
+                            <h2>Основные сведения</h2>
+                            <div class="info-block">
+                                <h3>Общая информация</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Полное наименование:</th>
+                                        <td>Частное образовательное учреждение дополнительного профессионального
+                                            образования "Академия вождения Мегаполис"</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Сокращенное наименование:</th>
+                                        <td>ЧОУ ДПО "Академия вождения Мегаполис"</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Дата создания:</th>
+                                        <td>06 ноября 2024 года</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Учредитель:</th>
+                                        <td>Петров Максим Сергеевич</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Место нахождения:</th>
+                                        <td>г. Кемерово, ул. Примерная, д. 10</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Режим и график работы:</th>
+                                        <td>Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Контактные телефоны:</th>
+                                        <td>+7 (923) 032-22-00</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Адреса электронной почты:</th>
+                                        <td>kem.megapolis@ya.ru</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Места осуществления образовательной деятельности:</th>
+                                        <td>г. Кемерово, ул. Примерная, д. 10 (учебные классы)<br>
+                                            г. Кемерово, пр-т Автодромный, д. 15 (автодром)</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Лицензия на осуществление образовательной деятельности:</th>
+                                        <td>Серия 42Л01 № 0009876, выдана Департаментом образования и науки Кемеровской области 15.01.2024 г., бессрочно</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Государственная аккредитация:</th>
+                                        <td>Выписка из реестра № АК 123456 от 20.11.2024 г. (действительна до 20.11.2027 г.)</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Структура и органы управления -->
+                        <div class="info-section-content" id="structure">
+                            <h2>Структура и органы управления образовательной организацией</h2>
+                            <div class="info-block">
+                                <h3>Органы управления</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Наименование структурного подразделения</th>
+                                        <th>ФИО и должность руководителя</th>
+                                        <th>Место нахождения</th>
+                                        <th>Адрес электронной почты</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Дирекция</td>
+                                        <td>Петров Петр Петрович - директор</td>
+                                        <td>г. Кемерово, ул. Примерная, д. 10, каб. 101</td>
+                                        <td>director@megapolis.ru</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Учебный отдел</td>
+                                        <td>Сидорова Мария Ивановна - заместитель директора по учебной работе</td>
+                                        <td>г. Кемерово, ул. Примерная, д. 10, каб. 102</td>
+                                        <td>edu@megapolis.ru</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Бухгалтерия</td>
+                                        <td>Кузнецова Ольга Сергеевна - главный бухгалтер</td>
+                                        <td>г. Кемерово, ул. Примерная, д. 10, каб. 103</td>
+                                        <td>buh@megapolis.ru</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Методический кабинет</td>
+                                        <td>Васильев Алексей Дмитриевич - методист</td>
+                                        <td>г. Кемерово, ул. Примерная, д. 10, каб. 201</td>
+                                        <td>method@megapolis.ru</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="info-block">
+                                <h3>Структурные подразделения</h3>
+                                <ul class="info-list">
+                                    <li><strong>Отдел практического обучения:</strong> г. Кемерово, ул. Примерная, д.
+                                        10, каб. 205</li>
+                                    <li><strong>Отдел теоретического обучения:</strong> г. Кемерово, ул. Примерная, д.
+                                        10, каб. 301</li>
+                                    <li><strong>Административный отдел:</strong> г. Кемерово, ул. Примерная, д. 10, каб.
+                                        101</li>
+                                    <li><strong>Учебный автодром:</strong> г. Кемерово, пр-т Автодромный, д. 15</li>
+                                </ul>
+                            </div>
+                            <div class="document-links">
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-file-contract"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Положение о структурных подразделениях</h4>
+                                        <p>PDF, 1.2 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-file-contract"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Положение о дирекции</h4>
+                                        <p>PDF, 0.9 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-file-contract"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Положение об учебном отделе</h4>
+                                        <p>PDF, 1.1 МБ</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Документы -->
+                        <div class="info-section-content" id="documents">
+                            <h2>Документы</h2>
+                            <div class="document-links">
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-file-contract"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Устав организации</h4>
+                                        <p>PDF, 2.4 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-file-certificate"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Лицензия на образовательную деятельность</h4>
+                                        <p>PDF, 1.8 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-clipboard-list"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Правила внутреннего распорядка обучающихся</h4>
+                                        <p>PDF, 0.9 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Правила внутреннего трудового распорядка</h4>
+                                        <p>PDF, 1.1 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-handshake"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Коллективный договор</h4>
+                                        <p>PDF, 1.5 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-chart-bar"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Отчет о результатах самообследования 2024</h4>
+                                        <p>PDF, 2.1 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-gavel"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Локальные нормативные акты</h4>
+                                        <p>ZIP, 3.2 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-exclamation-triangle"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Предписания органов контроля и отчеты об исполнении</h4>
+                                        <p>PDF, 1.7 МБ</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Образование -->
+                        <div class="info-section-content" id="education">
+                            <h2>Образование</h2>
+                            <div class="info-block">
+                                <h3>Реализуемые образовательные программы</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Программа</th>
+                                        <th>Уровень образования</th>
+                                        <th>Форма обучения</th>
+                                        <th>Срок обучения</th>
+                                        <th>Язык обучения</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Подготовка водителей категории "B"</td>
+                                        <td>Профессиональное обучение</td>
+                                        <td>Очная</td>
+                                        <td>3 месяца</td>
+                                        <td>Русский</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="info-block">
+                                <h3>Образовательная программа</h3>
+                                <p>Образовательная программа подготовки водителей категории "B" включает:</p>
+                                <ul class="info-list">
+                                    <li><strong>Учебные предметы:</strong> Основы законодательства в сфере дорожного движения, Психофизиологические основы деятельности водителя, Основы управления транспортными средствами, Первая помощь при дорожно-транспортном происшествии</li>
+                                    <li><strong>Учебные предметы (практика):</strong> Устройство и техническое обслуживание транспортных средств категории "B" как объектов управления, Основы управления транспортными средствами категории "B", Вождение транспортных средств категории "B" (с механической трансмиссией/с автоматической трансмиссией)</li>
+                                    <li><strong>Практика:</strong> Производственное обучение вождению транспортных средств категории "B"</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h3>Численность обучающихся</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Программа</th>
+                                        <th>За счет бюджетных средств</th>
+                                        <th>По договорам</th>
+                                        <th>Иностранные граждане</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Категория "B"</td>
+                                        <td>0</td>
+                                        <td>120</td>
+                                        <td>5</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="info-block">
+                                <h3>Трудоустройство выпускников</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Программа</th>
+                                        <th>Численность трудоустроенных выпускников</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Категория "B"</td>
+                                        <td>85 (из 90 выпускников прошлого учебного года)</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Руководство -->
+                        <div class="info-section-content" id="management">
+                            <h2>Руководство</h2>
+                            <div class="info-block">
+                                <h3>Руководящий состав</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Должность</th>
+                                        <th>ФИО</th>
+                                        <th>Контактный телефон</th>
+                                        <th>Электронная почта</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Директор</td>
+                                        <td>Петров Петр Петрович</td>
+                                        <td>+7 (923) 032-22-00 (доб. 101)</td>
+                                        <td>director@megapolis.ru</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Заместитель директора по учебной работе</td>
+                                        <td>Сидорова Мария Ивановна</td>
+                                        <td>+7 (923) 032-22-00 (доб. 102)</td>
+                                        <td>edu@megapolis.ru</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Главный бухгалтер</td>
+                                        <td>Кузнецова Ольга Сергеевна</td>
+                                        <td>+7 (923) 032-22-00 (доб. 103)</td>
+                                        <td>buh@megapolis.ru</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Педагогический состав -->
+                        <div class="info-section-content" id="teachers">
+                            <h2>Педагогический состав</h2>
+                            <div class="info-block">
+                                <h3>Преподаватели теоретических дисциплин</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>ФИО</th>
+                                        <th>Должность</th>
+                                        <th>Преподаваемые дисциплины</th>
+                                        <th>Образование</th>
+                                        <th>Стаж</th>
+                                        <th>Квалификация</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Иванов Алексей Сергеевич</td>
+                                        <td>Преподаватель ПДД</td>
+                                        <td>Основы законодательства в сфере дорожного движения, Основы управления транспортными средствами</td>
+                                        <td>Высшее, МАДИ, направление подготовки "Эксплуатация транспортно-технологических машин и комплексов", квалификация "Специалист"</td>
+                                        <td>8 лет</td>
+                                        <td>Высшая категория</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Смирнова Елена Викторовна</td>
+                                        <td>Преподаватель</td>
+                                        <td>Психофизиологические основы деятельности водителя, Первая помощь при дорожно-транспортном происшествии</td>
+                                        <td>Высшее, МГУ, направление подготовки "Психология", квалификация "Магистр"</td>
+                                        <td>6 лет</td>
+                                        <td>Первая категория</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="info-block">
+                                <h3>Мастера производственного обучения</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>ФИО</th>
+                                        <th>Должность</th>
+                                        <th>Преподаваемые дисциплины</th>
+                                        <th>Образование</th>
+                                        <th>Стаж</th>
+                                        <th>Категории</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Козлов Дмитрий Анатольевич</td>
+                                        <td>Мастер производственного обучения</td>
+                                        <td>Устройство и техническое обслуживание транспортных средств, Вождение транспортных средств категории "B"</td>
+                                        <td>Среднее специальное, Кемеровский техникум автомобильного транспорта, специальность "Техническое обслуживание и ремонт автомобильного транспорта", квалификация "Техник"</td>
+                                        <td>10 лет</td>
+                                        <td>B</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Никитин Сергей Петрович</td>
+                                        <td>Мастер производственного обучения</td>
+                                        <td>Устройство и техническое обслуживание транспортных средств, Вождение транспортных средств категории "B"</td>
+                                        <td>Высшее, Кузбасский государственный технический университет, направление подготовки "Наземные транспортно-технологические средства", квалификация "Бакалавр"</td>
+                                        <td>7 лет</td>
+                                        <td>B</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="info-block">
+                                <h3>Повышение квалификации</h3>
+                                <p>Все педагогические работники прошли повышение квалификации за последние 3 года по программам:</p>
+                                <ul class="info-list">
+                                    <li>"Современные методики преподавания ПДД" (2023 г.)</li>
+                                    <li>"Оказание первой помощи при ДТП" (2023 г.)</li>
+                                    <li>"Психология водителя и безопасность дорожного движения" (2022 г.)</li>
+                                    <li>"Инновационные технологии в обучении вождению" (2022 г.)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Материально-техническое обеспечение -->
+                        <div class="info-section-content" id="material-base">
+                            <h2>Материально-техническое обеспечение и оснащенность образовательного процесса. Доступная среда</h2>
+                            <div class="info-block">
+                                <h3>Учебные помещения</h3>
+                                <ul class="info-list">
+                                    <li><strong>Учебные классы:</strong> 4 оборудованных класса (120 м² каждый) с мультимедийным оборудованием, проекторами, интерактивными досками</li>
+                                    <li><strong>Компьютерный класс:</strong> 15 рабочих мест с ПК для проведения тестирования и теоретической подготовки</li>
+                                    <li><strong>Библиотека:</strong> Учебная литература, методические пособия, сборники тестов по ПДД</li>
+                                    <li><strong>Медиатека:</strong> Электронные образовательные ресурсы, видеоматериалы по вождению, интерактивные тесты</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h3>Автодром и транспортные средства</h3>
+                                <ul class="info-list">
+                                    <li><strong>Закрытая площадка:</strong> 5000 м² с современным покрытием, оборудованная элементами автодрома (змейка, эстакада, параллельная парковка, заезд в бокс, регулируемый перекресток)</li>
+                                    <li><strong>Учебные автомобили:</strong> 12 единиц (Kia Rio, Hyundai Solaris, Volkswagen Polo, Lada Granta) с дублированными педалями, оборудованные для обучения вождению</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h3>Информационные системы и ресурсы</h3>
+                                <ul class="info-list">
+                                    <li><strong>Доступ к информационным системам:</strong> Обеспечен доступ к информационно-телекоммуникационным сетям, включая специализированные образовательные порталы</li>
+                                    <li><strong>Электронные образовательные ресурсы:</strong> Обеспечен доступ к электронным библиотечным системам, онлайн-тренажерам по ПДД, видеокурсам по вождению</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h3>Доступная среда</h3>
+                                <ul class="info-list">
+                                    <li><strong>Пандусы:</strong> Оборудован вход в здание для маломобильных граждан</li>
+                                    <li><strong>Лифт:</strong> Отсутствует (1 этаж)</li>
+                                    <li><strong>Специальные учебные места:</strong> 2 места для инвалидов-колясочников в учебных классах</li>
+                                    <li><strong>Санузлы:</strong> Оборудован 1 санузел для маломобильных граждан</li>
+                                    <li><strong>Специальные технические средства:</strong> Отсутствуют</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Платные образовательные услуги -->
+                        <div class="info-section-content" id="paid-services">
+                            <h2>Платные образовательные услуги</h2>
+                            <div class="info-block">
+                                <h3>Стоимость обучения</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Программа</th>
+                                        <th>Стоимость</th>
+                                        <th>Форма оплаты</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Категория "B"</td>
+                                        <td>32 000 руб.</td>
+                                        <td>Единовременно или в рассрочку</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="document-links">
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-file-contract"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Порядок оказания платных услуг</h4>
+                                        <p>PDF, 0.8 МБ</p>
+                                    </div>
+                                </a>
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-handshake"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Образец договора на обучение</h4>
+                                        <p>PDF, 1.1 МБ</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Финансово-хозяйственная деятельность -->
+                        <div class="info-section-content" id="financial">
+                            <h2>Финансово-хозяйственная деятельность</h2>
+                            <div class="info-block">
+                                <h3>Финансовые показатели за 2024 год</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Показатель</th>
+                                        <th>Сумма (руб.)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Доходы от образовательной деятельности</td>
+                                        <td>8 500 000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Расходы на оплату труда</td>
+                                        <td>4 200 000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Расходы на содержание имущества</td>
+                                        <td>1 800 000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Налоговые платежи</td>
+                                        <td>950 000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Приобретение основных средств</td>
+                                        <td>1 200 000</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="info-block">
+                                <h3>Объем образовательной деятельности</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Источник финансирования</th>
+                                        <th>Объем деятельности (руб.)</th>
+                                    </tr>
+                                    <tr>
+                                        <td>За счет бюджетных ассигнований</td>
+                                        <td>0</td>
+                                    </tr>
+                                    <tr>
+                                        <td>По договорам об оказании платных образовательных услуг</td>
+                                        <td>8 500 000</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="document-links">
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <div>
+                                        <h4>План финансово-хозяйственной деятельности 2025</h4>
+                                        <p>PDF, 0.9 МБ</p>
+                                    </div>
+                                </a>
+
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Отчет о финансовых результатах 2024</h4>
+                                        <p>PDF, 1.3 МБ</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Вакантные места -->
+                        <div class="info-section-content" id="vacancies">
+                            <h2>Вакантные места для приема (перевода) обучающихся</h2>
+                            <div class="info-block">
+                                <h3>На 2024/2025 учебный год</h3>
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Программа</th>
+                                        <th>Бюджетные места</th>
+                                        <th>Платные места</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Категория "B"</td>
+                                        <td>0</td>
+                                        <td>25</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Стипендии и меры поддержки -->
+                        <div class="info-section-content" id="scholarships">
+                            <h2>Стипендии и меры поддержки обучающихся</h2>
+                            <div class="info-block">
+                                <h3>Меры поддержки</h3>
+                                <ul class="info-list">
+                                    <li><strong>Стипендии:</strong> Не предусмотрены</li>
+                                    <li><strong>Общежитие:</strong> Не предоставляется</li>
+                                    <li><strong>Трудоустройство:</strong> Содействие в трудоустройстве выпускников</li>
+                                    <li><strong>Рассрочка платежа:</strong> Возможность оплаты обучения в рассрочку</li>
+                                    <li><strong>Социальные скидки:</strong> Скидка 10% для студентов, пенсионеров, многодетных семей</li>
+                                </ul>
+                            </div>
+                            <div class="info-block">
+                                <h3>Информация о жилых помещениях</h3>
+                                <ul class="info-list">
+                                    <li><strong>Общежитие:</strong> Отсутствует</li>
+                                    <li><strong>Интернат:</strong> Отсутствует</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Международное сотрудничество -->
+                        <div class="info-section-content" id="international">
+                            <h2>Международное сотрудничество</h2>
+                            <div class="info-block">
+                                <h3>Информация о сотрудничестве</h3>
+                                <ul class="info-list">
+                                    <li><strong>Договоры:</strong> На текущий момент договоры о международном сотрудничестве не заключены</li>
+                                    <li><strong>Планируемые договоры:</strong> На текущий момент договоры о международном сотрудничестве не планируются к заключению</li>
+                                    <li><strong>Иностранные обучающиеся:</strong> Принимаются на общих основаниях</li>
+                                    <li><strong>Язык обучения:</strong> Русский</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Организация питания -->
+                        <div class="info-section-content" id="nutrition">
+                            <h2>Организация питания в образовательной организации</h2>
+                            <div class="info-block">
+                                <h3>Условия питания и охраны здоровья</h3>
+                                <ul class="info-list">
+                                    <li><strong>Столовая:</strong> Отсутствует</li>
+                                    <li><strong>Буфет:</strong> Автоматы с напитками и снеками</li>
+                                    <li><strong>Охрана здоровья:</strong> Медицинская аптечка первой помощи, регулярные инструктажи по технике безопасности</li>
+                                    <li><strong>Рекомендации:</strong> Рядом с автошколой расположены кафе и столовые</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Образовательные стандарты -->
+                        <div class="info-section-content" id="standards">
+                            <h2>Образовательные стандарты и требования</h2>
+                            <div class="info-block">
+                                <h3>Применяемые стандарты</h3>
+                                <ul class="info-list">
+                                    <li><strong>Федеральные стандарты:</strong>
+                                        <a href="https://base.garant.ru" target="_blank">Приказ Минобрнауки России от 26.12.2013 N 1408 "Об утверждении примерных программ профессионального обучения водителей транспортных средств соответствующих категорий и подкатегорий"</a>
+                                    </li>
+                                    <li><strong>Примерные программы:</strong>
+                                        <a href="https://base.garant.ru" target="_blank">Примерная программа профессионального обучения водителей транспортных средств категории "B"</a>
+                                    </li>
+                                    <li><strong>Требования к результатам:</strong> Соответствие квалификационным требованиям, установленным законодательством Российской Федерации</li>
+                                </ul>
+                            </div>
+                            <div class="document-links">
+                                <a href="#" class="document-link">
+                                    <div class="document-icon">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Образовательные стандарты организации</h4>
+                                        <p>PDF, 0.7 МБ</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="img/logo(nottitle).svg" alt="Мегаполис">
+                    </div>
+                    <p>Академия вождения "Мегаполис" - новое качество обучения вождению в Кемерово. Первый год работы,
+                        современный подход и опытные инструкторы.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> г. Кемерово, пр. Шахтёров, д. 72</li>
+                        <li><a href="tel:+79230322200"><i class="fas fa-phone"></i> +7 (923) 032-22-00</a></li>
+                        <li><a href="mailto:kem.megapolis@ya.ru"><i class="fas fa-envelope"></i> kem.megapolis@ya.ru</a>
+                        </li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#advantages">Преимущества</a></li>
+                        <li><a href="#prices">Цены</a></li>
+                        <li><a href="#fleet">Автопарк</a></li>
+                        <li><a href="#instructors">Инструкторы</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                        <li><a href="organization-info.html">Сведения об организации</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Академия вождения "Мегаполис". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/org.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мегаполис - Автошкола в Кемерово | Обучение на категорию B</title>
+    <link rel="icon" type="image/x-icon" href="img/icon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <!-- Модальное окно для записи -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <button class="modal-close" id="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2>Позвоните нам!</h2>
+            <p>Мы проконсультируем вас по всем вопросам и поможем выбрать подходящий график обучения.</p>
+
+            <div class="modal-contacts">
+                <div class="modal-contact-item">
+                    <div class="modal-contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="modal-contact-text">
+                        <h3>Телефон</h3>
+                        <p><a href="tel:+79230322200">+7 (923) 032-22-00</a></p>
+                    </div>
+                </div>
+                <div class="modal-contact-item">
+                    <div class="modal-contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="modal-contact-text">
+                        <h3>Email</h3>
+                        <p><a href="mailto:kem.megapolis@ya.ru">kem.megapolis@ya.ru</a></p>
+                    </div>
+                </div>
+                <div class="modal-contact-item">
+                    <div class="modal-contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="modal-contact-text">
+                        <h3>Адрес</h3>
+                        <p>г. Кемерово, ул. Примерная, д. 10</p>
+                    </div>
+                </div>
+            </div>
+
+            <p><strong>Режим работы:</strong> Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</p>
+        </div>
+    </div>
+
+    <!-- Шапка с блоками -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="img/logo.svg" alt="Мегаполис">
+            </div>
+
+            <nav>
+                <ul class="nav-blocks">
+                    <li class="nav-block">
+                        <a href="#about">
+                            <i class="fas fa-school"></i>
+                            <span>О нас</span>
+                        </a>
+                    </li>
+                    <li class="nav-block">
+                        <a href="#advantages">
+                            <i class="fas fa-star"></i>
+                            <span>Преимущества</span>
+                        </a>
+                    </li>
+                    <li class="nav-block">
+                        <a href="#prices">
+                            <i class="fas fa-tag"></i>
+                            <span>Цены</span>
+                        </a>
+                    </li>
+                    <li class="nav-block">
+                        <a href="#fleet">
+                            <i class="fas fa-car"></i>
+                            <span>Автопарк</span>
+                        </a>
+                    </li>
+                    <li class="nav-block">
+                        <a href="#instructors">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Инструкторы</span>
+                        </a>
+                    </li>
+                    <li class="nav-block">
+                        <a href="#contacts">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Контакты</span>
+                        </a>
+                    </li>
+                    <li class="nav-block">
+                        <a href="organization-info.html">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Сведения об организации</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+79230322200" class="phone">
+                    <i class="fas fa-phone"></i> +7 (923) 032-22-00
+                </a>
+                <a href="#" class="btn btn-primary signup-btn">
+                    <i class="fas fa-calendar-check"></i> Записаться
+                </a>
+
+            </div>
+
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Первый экран -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Первый год работы в Кемерово!</span>
+                </div>
+                <h1>Научим водить автомобиль с нуля за 3 месяца</h1>
+                <p class="hero-subtitle">Академия вождения "Мегаполис" - новое качество обучения вождению в Кемерово.
+                    Современный подход, опытные инструкторы и гарантия сдачи экзамена.</p>
+
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Современные методики обучения</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Индивидуальный подход к каждому</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Удобное расположение в центре города</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary signup-btn">
+                        <i class="fas fa-calendar-check"></i> Записаться на обучение
+                    </a>
+                    <a href="#prices" class="btn btn-secondary">
+                        <i class="fas fa-tag"></i> Узнать цены
+                    </a>
+                    <a href="organization-info.html" class="btn btn-accent">
+                        <i class="fas fa-info-circle"></i> Сведения об организации
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">1-й</div>
+                        <div class="stat-label">год работы</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">90%</div>
+                        <div class="stat-label">сдают с первого раза</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">3 мес</div>
+                        <div class="stat-label">длительность курса</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Автошкола "Мегаполис" в Кемерово</h2>
+                <p class="section-subtitle">Мы открылись в 2025 году и уже заслужили доверие более 100 учеников</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Почему выбирают нашу автошколу?</h3>
+                    <p>Мы - молодая, но амбициозная автошкола, которая с первого дня работы ставит качество обучения
+                        выше всего. Наша команда - это опытные инструкторы с педагогическим подходом и современными
+                        методиками преподавания.</p>
+
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Современный подход</h4>
+                                <p>Используем интерактивные материалы и индивидуальный подход к каждому ученику</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-car-side"></i>
+                            <div>
+                                <h4>Новые автомобили</h4>
+                                <p>Обучение на современных автомобилях с МКПП и АКПП</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <div>
+                                <h4>Удобное расположение</h4>
+                                <p>Находимся в центре Кемерово, рядом с остановками общественного транспорта</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <div class="about-photo">
+                        <img src="img/classroom.jpg" alt="Наш учебный класс" loading="lazy">
+                    </div>
+                    <p class="photo-caption">Наш учебный класс</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши преимущества</h2>
+                <p class="section-subtitle">Почему ученики выбирают именно нашу автошколу</p>
+            </div>
+
+            <div class="advantages-grid">
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">
+                        <i class="fas fa-user-clock"></i>
+                    </div>
+                    <h3>Гибкий график</h3>
+                    <p>Занятия в удобное для вас время - утром, днем, вечером и даже в выходные дни</p>
+                </div>
+
+                <div class="advantage-card fade-in delay-1">
+                    <div class="advantage-icon">
+                        <i class="fas fa-car-alt"></i>
+                    </div>
+                    <h3>Современный автопарк</h3>
+                    <p>Новые автомобили Лада Гранта и Mосквич 3 с МКПП и АКПП, кондиционером и дублирующими педалями
+                    </p>
+                </div>
+
+                <div class="advantage-card fade-in delay-2">
+                    <div class="advantage-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Опытные инструкторы</h3>
+                    <p>Инструкторы со стажем преподавания от 5 лет, которые найдут подход к каждому ученику</p>
+                </div>
+
+                <div class="advantage-card fade-in delay-3">
+                    <div class="advantage-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Доступные цены</h3>
+                    <p>Предоставляем рассрочку платежа без переплат. Первоначальный взнос всего 10%</p>
+                </div>
+
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3>Собственный автодром</h3>
+                    <p>Современная оборудованная площадка для отработки всех элементов вождения в комфортных условиях
+                    </p>
+                </div>
+
+                <div class="advantage-card fade-in delay-1">
+                    <div class="advantage-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Высокий процент сдачи</h3>
+                    <p>90% наших учеников успешно сдают экзамен в ГИБДД с первого раза благодаря качественной подготовке
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цены -->
+    <section class="prices" id="prices">
+        <div class="container">
+            <div class="section-header">
+                <h2>Стоимость обучения</h2>
+                <p class="section-subtitle">Прозрачные цены без скрытых платежей</p>
+            </div>
+
+            <div class="price-cards">
+                <div class="price-card featured">
+                    <div class="price-badge">ХИТ</div>
+                    <div class="price-header">
+                        <h3>Категория B</h3>
+                        <p>Полный курс обучения</p>
+                    </div>
+                    <div class="price-amount">
+                        <span class="amount">от ₽52 000</span>
+                    </div>
+                    <div class="price-image">
+                        <img src="img/category-b.png" alt="Категория B" loading="lazy">
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check"></i> 134 часа теории</li>
+                        <li><i class="fas fa-check"></i> 56 часов практики</li>
+                        <li><i class="fas fa-check"></i> Учебные материалы</li>
+                        <li><i class="fas fa-check"></i> Внутренние экзамены</li>
+                        <li><i class="fas fa-check"></i> Сопровождение в ГИБДД</li>
+                        <li><i class="fas fa-check"></i> Рассрочка платежа</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary signup-btn">Записаться</a>
+                </div>
+
+                <div class="price-notes">
+                    <div class="note">
+                        <i class="fas fa-info-circle"></i>
+                        <p>В стоимость не входит госпошлина за получение водительского удостоверения (4000 руб)</p>
+                    </div>
+                    <div class="note">
+                        <i class="fas fa-percentage"></i>
+                        <p>Предоставляем рассрочку платежа. Первоначальный взнос - 10% от стоимости обучения</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Автопарк -->
+    <section class="fleet" id="fleet">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наш автопарк</h2>
+                <p class="section-subtitle">Современные и надежные автомобили для комфортного обучения</p>
+            </div>
+
+            <div class="fleet-cards">
+                <div class="fleet-card fade-in">
+                    <div class="car-image">
+                        <img src="img/lada-granta.jpg" alt="Lada Granta" loading="lazy">
+                    </div>
+                    <h3>Lada Granta</h3>
+                    <p>Современный седан с МКПП, идеален для обучения</p>
+                    <div class="car-specs">
+                        <span><i class="fas fa-cog"></i> МКПП</span>
+                        <span><i class="fas fa-snowflake"></i> Кондиционер</span>
+                    </div>
+                </div>
+
+                <div class="fleet-card fade-in delay-1">
+                    <div class="car-image">
+                        <img src="img/moskvich-3.png" alt="Moskvich 3" loading="lazy">
+                    </div>
+                    <h3>Moskvich 3</h3>
+                    <p>Надежный автомобиль с АКПП для отработки навыков</p>
+                    <div class="car-specs">
+                        <span><i class="fas fa-cog"></i> АКПП</span>
+                        <span><i class="fas fa-snowflake"></i> Кондиционер</span>
+                    </div>
+                </div>
+
+                <div class="fleet-card fade-in delay-2">
+                    <div class="car-image">
+                        <img src="img/renault-megane.png" alt="Renault Megane" loading="lazy">
+                    </div>
+                    <h3>Renault Megane</h3>
+                    <p>Комфортный хэтчбек с АКПП для городского вождения</p>
+                    <div class="car-specs">
+                        <span><i class="fas fa-cog"></i> АКПП</span>
+                        <span><i class="fas fa-snowflake"></i> Кондиционер</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Инструкторы -->
+    <section class="instructors" id="instructors">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши инструкторы</h2>
+                <p class="section-subtitle">Опытные преподаватели с индивидуальным подходом к каждому ученику</p>
+            </div>
+
+            <div class="instructor-cards">
+                <div class="instructor-card fade-in">
+                    <div class="instructor-photo">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Иванов Алексей Сергеевич</h3>
+                    <div class="instructor-exp">Опыт 8 лет</div>
+                    <p>Мастер производственного обучения, высшее образование</p>
+                    <div class="instructor-specs">
+                        <span><i class="fas fa-car"></i> Категория B</span>
+                        <span><i class="fas fa-comments"></i> Индивидуальный подход</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card fade-in delay-1">
+                    <div class="instructor-photo">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Смирнова Елена Викторовна</h3>
+                    <div class="instructor-exp">Опыт 6 лет</div>
+                    <p>Преподаватель ПДД, высшее образование</p>
+                    <div class="instructor-specs">
+                        <span><i class="fas fa-car"></i> Категория B</span>
+                        <span><i class="fas fa-comments"></i> Терпеливый подход</span>
+                    </div>
+                </div>
+
+                <div class="instructor-card fade-in delay-2">
+                    <div class="instructor-photo">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Козлов Дмитрий Анатольевич</h3>
+                    <div class="instructor-exp">Опыт 10 лет</div>
+                    <p>Мастер производственного обучения, среднее специальное образование</p>
+                    <div class="instructor-specs">
+                        <span><i class="fas fa-car"></i> Категория B</span>
+                        <span><i class="fas fa-comments"></i> Опытный наставник</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <div class="section-header">
+                <h2>Контакты</h2>
+                <p class="section-subtitle">Свяжитесь с нами любым удобным способом</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Адрес</h3>
+                            <p>г. Кемерово, пр. Шахтёров, д. 72</p>
+                            <p>Вход со стороны парковки</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Телефон</h3>
+                            <p><a href="tel:+79230322200">+7 (923) 032-22-00</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <a href="mailto:kem.megapolis@ya.ru">kem.megapolis@ya.ru</a>
+                            <p>Ответим в течение 24 часов</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Режим работы</h3>
+                            <p>Пн-Пт: 9:00-20:00</p>
+                            <p>Сб-Вс: 10:00-18:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+    <div class="map-container">
+        <iframe 
+            src="https://yandex.ru/map-widget/v1/?ll=86.124771%2C55.406467&mode=whatshere&whatshere%5Bpoint%5D=86.124248%2C55.406055&whatshere%5Bzoom%5D=17&z=17.6" 
+            width="100%" 
+            height="400" 
+            frameborder="0" 
+            allowfullscreen="true"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Готовы начать водить?</h2>
+                <p>Запишитесь на обучение в акажемию вождения "Мегаполис" и получите качественную подготовку к экзаменам в
+                    ГИБДД!</p>
+                <a href="#" class="btn btn-primary signup-btn">
+                    <i class="fas fa-calendar-check"></i> Записаться на обучение
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="img/logo(nottitle).svg" alt="Мегаполис">
+                    </div>
+                    <p>Академия вождения "Мегаполис" - новое качество обучения вождению в Кемерово. Первый год работы,
+                        современный подход и опытные инструкторы.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> г. Кемерово, пр. Шахтёров, д. 72</li>
+                        <li><a href="tel:+79230322200"><i class="fas fa-phone"></i> +7 (923) 032-22-00</a></li>
+                        <li><a href="mailto:kem.megapolis@ya.ru"><i class="fas fa-envelope"></i> kem.megapolis@ya.ru</a>
+                        </li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-20:00, Сб-Вс: 10:00-18:00</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#advantages">Преимущества</a></li>
+                        <li><a href="#prices">Цены</a></li>
+                        <li><a href="#fleet">Автопарк</a></li>
+                        <li><a href="#instructors">Инструкторы</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                        <li><a href="organization-info.html">Сведения об организации</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Академия вождения "Мегаполис". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>

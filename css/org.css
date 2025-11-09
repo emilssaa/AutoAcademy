@@ -1,0 +1,419 @@
+/* Стили для страницы сведений об организации */
+.info-page {
+    padding: 120px 0 80px;
+    background: var(--light);
+    min-height: calc(100vh - 200px);
+}
+
+.info-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--primary);
+    text-decoration: none;
+    margin-bottom: 2rem;
+    font-weight: 500;
+    transition: var(--transition);
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius);
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.back-link:hover {
+    gap: 0.8rem;
+    background: var(--light);
+}
+
+.info-buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.info-btn {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem;
+    background: var(--light);
+    border: 2px solid var(--gray-light);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+    text-align: left;
+    font-size: 1rem;
+    font-weight: 500;
+    width: 100%;
+    outline: none;
+}
+
+.info-btn:hover {
+    background: white;
+    border-color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.info-btn.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.info-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.1);
+}
+
+.info-btn i {
+    font-size: 1.3rem;
+    width: 24px;
+    text-align: center;
+}
+
+.info-display {
+    margin-top: 2rem;
+    min-height: 400px;
+    scroll-margin-top: 20px;
+}
+
+.info-placeholder {
+    text-align: center;
+    padding: 3rem;
+    color: var(--gray);
+}
+
+.info-placeholder i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--gray-light);
+}
+
+.info-section-content {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.info-block {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--gray-light);
+}
+
+.info-block:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.info-block h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    box-shadow: var(--shadow);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.info-table th,
+.info-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--gray-light);
+}
+
+.info-table th {
+    background: rgba(74, 108, 247, 0.05);
+    font-weight: 600;
+    color: var(--dark);
+    width: 30%;
+}
+
+.info-table tr:last-child th,
+.info-table tr:last-child td {
+    border-bottom: none;
+}
+
+.info-list {
+    list-style: none;
+    margin: 1.5rem 0;
+}
+
+.info-list li {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--gray-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-list li:last-child {
+    border-bottom: none;
+}
+
+.document-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.document-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem;
+    background: var(--light);
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: var(--dark);
+    transition: var(--transition);
+    border: 1px solid var(--gray-light);
+    outline: none;
+}
+
+.document-link:hover {
+    background: white;
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+    border-color: var(--primary);
+}
+
+.document-link:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.1);
+}
+
+.document-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--primary);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+/* Адаптивность для страницы сведений */
+@media (max-width: 1024px) {
+    .info-buttons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .info-page {
+        padding: 100px 0 40px;
+    }
+    
+    .info-content {
+        padding: 1.5rem;
+    }
+    
+    .info-buttons-grid {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+        margin: 1.5rem 0;
+    }
+    
+    .info-btn {
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .info-btn i {
+        font-size: 1.1rem;
+    }
+    
+    .document-links {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+    
+    .info-table {
+        display: block;
+        overflow-x: auto;
+        font-size: 0.9rem;
+    }
+    
+    .info-table th,
+    .info-table td {
+        padding: 0.8rem;
+        white-space: nowrap;
+    }
+    
+    .info-table th {
+        width: 40%;
+    }
+    
+    .info-block {
+        margin-bottom: 2rem;
+        padding-bottom: 1.5rem;
+    }
+    
+    .info-block h3 {
+        font-size: 1.1rem;
+    }
+    
+    .info-placeholder {
+        padding: 2rem 1rem;
+    }
+    
+    .info-placeholder i {
+        font-size: 2.5rem;
+    }
+    
+    .document-link {
+        padding: 1rem;
+    }
+    
+    .document-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .info-content {
+        padding: 1rem;
+    }
+    
+    .info-btn {
+        padding: 0.8rem;
+        font-size: 0.85rem;
+    }
+    
+    .info-btn i {
+        font-size: 1rem;
+    }
+    
+    .info-table th,
+    .info-table td {
+        padding: 0.6rem;
+        font-size: 0.85rem;
+    }
+    
+    .info-table th {
+        width: 45%;
+    }
+    
+    .info-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .document-link {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.8rem;
+    }
+    
+    h1 {
+        font-size: 1.6rem;
+    }
+    
+    h2 {
+        font-size: 1.4rem;
+    }
+}
+
+/* Убираем обводку при наведении на мобильных устройствах */
+@media (hover: none) and (pointer: coarse) {
+    .info-btn:hover {
+        transform: none;
+        box-shadow: none;
+        border-color: var(--gray-light);
+        background: var(--light);
+    }
+    
+    .info-btn.active:hover {
+        background: var(--primary);
+        border-color: var(--primary);
+    }
+    
+    .document-link:hover {
+        transform: none;
+        box-shadow: none;
+        border-color: var(--gray-light);
+        background: var(--light);
+    }
+    
+    .nav-block a:hover {
+        transform: none;
+        box-shadow: none;
+        background: var(--light);
+        color: var(--dark);
+    }
+    
+    .nav-block a:hover i {
+        color: var(--primary);
+    }
+}
+
+/* Улучшения для доступности */
+.info-btn:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.document-link:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* Плавная прокрутка для всех элементов */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Улучшения для таблиц на мобильных */
+@media (max-width: 480px) {
+    .info-table {
+        font-size: 0.8rem;
+    }
+    
+    .info-table th,
+    .info-table td {
+        padding: 0.5rem;
+    }
+    
+    .info-table th {
+        width: 50%;
+    }
+}
